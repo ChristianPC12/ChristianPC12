@@ -56,10 +56,7 @@ Co-author of *SerenityApp*, Revista Tecnología en Marcha, 2026
 
 ## Activity
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChristianPC12&layout=compact&hide_border=true&langs_count=8" alt="Top languages" height="165">
-  <img src="https://streak-stats.demolab.com?user=ChristianPC12&hide_border=true" alt="GitHub streak" height="165">
-</p>
+<img src="https://streak-stats.demolab.com?user=ChristianPC12&hide_border=true" alt="GitHub streak">
 
 ---
-🇨🇷 Ingeniería en TI (UTN). Nube con Azure, desarrollo .NET y frontend.
+Costa Rica · Ingeniería en TI (UTN). Nube con Azure, desarrollo .NET y frontend.
