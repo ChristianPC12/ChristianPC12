@@ -1,9 +1,9 @@
-<img src="banner.png" alt="Christian Paniagua Castro · Cloud & Platform (Azure) · .NET Developer" width="100%">
+<p align="center">
+  <img src="terminal.svg" alt="Christian Paniagua Castro · Cloud & Platform (Azure) · .NET Developer" width="100%">
+</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/christian-paniagua-castro">LinkedIn</a> ·
-  <a href="mailto:crisp314528@gmail.com">crisp314528@gmail.com</a> ·
-  Costa Rica
+  <a href="https://linkedin.com/in/christian-paniagua-castro">LinkedIn</a> · Costa Rica
 </p>
 
 I work with Microsoft Azure (AZ-900) on infrastructure and identity,
