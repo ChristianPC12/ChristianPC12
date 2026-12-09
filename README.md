@@ -1,16 +1,46 @@
-## Hi there 👋
+# Christian Paniagua Castro
 
-<!--
-**ChristianPC12/ChristianPC12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cloud & Platform (Azure) · .NET Developer** · Costa Rica
+[LinkedIn](https://linkedin.com/in/christian-paniagua-castro) · crisp314528@gmail.com
 
-Here are some ideas to get you started:
+I work with Microsoft Azure (AZ-900) on infrastructure and identity,
+and I build software in C#/.NET and Python. Available for an internship
+from January 2027, remote or in the San José area.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I've built
+
+**Hybrid infrastructure on Azure**: Active Directory synced with Entra ID,
+point-to-site VPN with Azure VPN Gateway, Azure Files and 802.1X Wi-Fi with
+NPS/RADIUS. Led a team of 6; delivered ahead of schedule.
+
+**Consola7**: C#/.NET 10 desktop app for multi-screen presentations.
+Reworked the video engine: GPU usage went from 59% to 9% on 6 screens.
+NativeAOT build starts in 0.3–0.6 s.
+
+**LESCOCam**: Python + MediaPipe engine that recognizes ~2,161 words of
+Costa Rican Sign Language, fully on-device. Team lead (4 people).
+
+**[CRM Bastos](https://github.com/ChristianPC12/CRM_INTEGRADOR1)**: PHP (MVC)
++ MySQL CRM that went to production, with a Node.js/Express REST API for QR codes.
+Winning project of the course.
+
+## Stack
+
+- **Cloud & infra:** Azure, Entra ID, Active Directory, Windows Server, Linux
+- **Networking:** VLAN, OSPF, ACL, NAT, VPN, 802.1X/RADIUS
+- **Code:** C#/.NET, Python, Java, PHP, JavaScript, SQL
+- **Tools:** Git, GitKraken, VS Code
+
+## Certifications
+
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Cisco Networking Academy: ITN · SRWE · ENSA
+- Next up: AZ-104
+
+## Research
+
+Co-author of *SerenityApp*, Revista Tecnología en Marcha, 2026
+([doi.org/10.18845/tm.v39i3.8746](https://doi.org/10.18845/tm.v39i3.8746))
+
+---
+🇨🇷 Ingeniería en TI (UTN). Nube con Azure y desarrollo .NET.
