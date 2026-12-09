@@ -72,13 +72,5 @@ Winning project of the course.
 Co-author of *SerenityApp*, Revista Tecnología en Marcha, 2026
 ([doi.org/10.18845/tm.v39i3.8746](https://doi.org/10.18845/tm.v39i3.8746))
 
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChristianPC12/ChristianPC12/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChristianPC12/ChristianPC12/output/github-snake.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/ChristianPC12/ChristianPC12/output/github-snake.svg" width="100%">
-</picture>
-
 ---
 Costa Rica · Ingeniería en TI (UTN). Nube con Azure, desarrollo .NET y frontend.
