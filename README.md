@@ -20,8 +20,8 @@ NativeAOT build starts in 0.3–0.6 s.
 **LESCOCam**: Python + MediaPipe engine that recognizes ~2,161 words of
 Costa Rican Sign Language, fully on-device. Team lead (4 people).
 
-**[CRM Bastos](https://github.com/ChristianPC12/CRM_INTEGRADOR1)**: PHP (MVC)
-+ MySQL CRM that went to production, with a Node.js/Express REST API for QR codes.
+**[CRM Bastos](https://github.com/ChristianPC12/CRM_INTEGRADOR1)**: PHP (MVC) and MySQL
+CRM that went to production, with a Node.js/Express REST API for QR codes.
 Winning project of the course.
 
 ## Stack
