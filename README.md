@@ -29,7 +29,37 @@ Winning project of the course.
 
 ## Stack
 
-<img src="stack-snake.svg" width="100%" alt="Stack — Cloud & infra: Azure, Entra ID, Active Directory, Windows Server, Linux, Docker, VirtualBox, Citrix Hypervisor. Backend: C#, .NET, Python, Java, PHP, Node.js (Express), REST APIs. Frontend: HTML, CSS, JavaScript, TypeScript, jQuery, Bootstrap, React (Vite), Vue. Data & tools: SQL Server, MySQL, PostgreSQL, Git, GitHub, VS Code. Networking: VLAN, OSPF, ACL, NAT, VPN, 802.1X/RADIUS, DNS.">
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>Cloud &amp; infra</b><br>
+<sub>Azure · Entra ID · Active Directory · Windows Server · Linux · Docker · VirtualBox · Citrix Hypervisor</sub><br><br>
+<img src="https://skillicons.dev/icons?i=azure,windows,linux,docker" height="42" alt="Azure, Windows Server, Linux, Docker">
+</td>
+<td width="50%" valign="top">
+<b>Backend</b><br>
+<sub>C# · .NET · Python · Java · PHP · Node.js (Express) · REST APIs</sub><br><br>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,php,nodejs,express" height="42" alt="C#, .NET, Python, Java, PHP, Node.js, Express">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Frontend</b><br>
+<sub>HTML · CSS · JavaScript · TypeScript · jQuery · Bootstrap · React (Vite) · Vue</sub><br><br>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,jquery,bootstrap,react,vite,vue" height="42" alt="HTML, CSS, JavaScript, TypeScript, jQuery, Bootstrap, React, Vite, Vue">
+</td>
+<td width="50%" valign="top">
+<b>Data &amp; tools</b><br>
+<sub>SQL Server · MySQL · PostgreSQL · Git · GitHub · VS Code</sub><br><br>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode" height="42" alt="MySQL, PostgreSQL, Git, GitHub, VS Code">
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<b>Networking</b>&nbsp;&nbsp; <code>VLAN</code> <code>OSPF</code> <code>ACL</code> <code>NAT</code> <code>VPN</code> <code>802.1X / RADIUS</code> <code>DNS</code>
+</td>
+</tr>
+</table>
 
 ## Certifications
 
@@ -45,6 +75,12 @@ Co-author of *SerenityApp*, Revista Tecnología en Marcha, 2026
 ## Activity
 
 <img src="https://streak-stats.demolab.com?user=ChristianPC12&hide_border=true" alt="GitHub streak">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChristianPC12/ChristianPC12/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChristianPC12/ChristianPC12/output/github-snake.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/ChristianPC12/ChristianPC12/output/github-snake.svg" width="100%">
+</picture>
 
 ---
 Costa Rica · Ingeniería en TI (UTN). Nube con Azure, desarrollo .NET y frontend.
