@@ -74,7 +74,7 @@ Co-author of *SerenityApp*, Revista Tecnología en Marcha, 2026
 
 ## Activity
 
-<img src="highlights.svg" width="100%" alt="GitHub Pro member · 685+ contributions in the last year · 14 repositories contributed to · 46 repositories">
+<img src="activity-highlights.svg" width="100%" alt="GitKraken as my Git client · 686 contributions in 2026 · 14 repositories contributed to · 46 repositories">
 
 ---
 Costa Rica · Ingeniería en TI (UTN). Nube con Azure, desarrollo .NET y frontend.
