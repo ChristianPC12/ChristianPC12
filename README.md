@@ -72,5 +72,9 @@ Winning project of the course.
 Co-author of *SerenityApp*, Revista Tecnología en Marcha, 2026
 ([doi.org/10.18845/tm.v39i3.8746](https://doi.org/10.18845/tm.v39i3.8746))
 
+## Activity
+
+<img src="highlights.svg" width="100%" alt="GitHub Pro member · 685+ contributions in the last year · 14 repositories contributed to · 46 repositories">
+
 ---
 Costa Rica · Ingeniería en TI (UTN). Nube con Azure, desarrollo .NET y frontend.
