@@ -74,8 +74,6 @@ Co-author of *SerenityApp*, Revista Tecnología en Marcha, 2026
 
 ## Activity
 
-<img src="https://streak-stats.demolab.com?user=ChristianPC12&hide_border=true" alt="GitHub streak">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChristianPC12/ChristianPC12/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChristianPC12/ChristianPC12/output/github-snake.svg">
