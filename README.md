@@ -1,11 +1,14 @@
-# Christian Paniagua Castro
+<img src="banner.png" alt="Christian Paniagua Castro · Cloud & Platform (Azure) · .NET Developer" width="100%">
 
-**Cloud & Platform (Azure) · .NET Developer** · Costa Rica
-[LinkedIn](https://linkedin.com/in/christian-paniagua-castro) · crisp314528@gmail.com
+<p align="center">
+  <a href="https://linkedin.com/in/christian-paniagua-castro">LinkedIn</a> ·
+  <a href="mailto:crisp314528@gmail.com">crisp314528@gmail.com</a> ·
+  Costa Rica
+</p>
 
 I work with Microsoft Azure (AZ-900) on infrastructure and identity,
-and I build software in C#/.NET and Python. Available for an internship
-from January 2027, remote or in the San José area.
+and I build software in C#/.NET and Python, with solid frontend experience.
+Available for an internship from January 2027, remote or in the San José area.
 
 ## What I've built
 
@@ -26,10 +29,19 @@ Winning project of the course.
 
 ## Stack
 
-- **Cloud & infra:** Azure, Entra ID, Active Directory, Windows Server, Linux
-- **Networking:** VLAN, OSPF, ACL, NAT, VPN, 802.1X/RADIUS
-- **Code:** C#/.NET, Python, Java, PHP, JavaScript, SQL
-- **Tools:** Git, GitKraken, VS Code
+**Cloud & infra**: Azure, Entra ID, Active Directory, Windows Server, Linux, Docker, VirtualBox, Citrix Hypervisor<br>
+<img src="https://skillicons.dev/icons?i=azure,windows,linux,docker" alt="Cloud and infrastructure">
+
+**Backend**: C#/.NET, Python, Java, PHP, Node.js (Express), REST APIs<br>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,php,nodejs,express" alt="Backend">
+
+**Frontend**: HTML, CSS, JavaScript, TypeScript, jQuery, Bootstrap, React (Vite), Vue<br>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,jquery,bootstrap,react,vite,vue" alt="Frontend">
+
+**Data & tools**: SQL Server, MySQL, PostgreSQL, Git, VS Code<br>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode" alt="Data and tools">
+
+**Networking**: VLAN, OSPF, ACL, NAT, VPN, 802.1X/RADIUS, DNS
 
 ## Certifications
 
@@ -42,5 +54,12 @@ Winning project of the course.
 Co-author of *SerenityApp*, Revista Tecnología en Marcha, 2026
 ([doi.org/10.18845/tm.v39i3.8746](https://doi.org/10.18845/tm.v39i3.8746))
 
+## Activity
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChristianPC12&layout=compact&hide_border=true&langs_count=8" alt="Top languages" height="165">
+  <img src="https://streak-stats.demolab.com?user=ChristianPC12&hide_border=true" alt="GitHub streak" height="165">
+</p>
+
 ---
-🇨🇷 Ingeniería en TI (UTN). Nube con Azure y desarrollo .NET.
+🇨🇷 Ingeniería en TI (UTN). Nube con Azure, desarrollo .NET y frontend.
