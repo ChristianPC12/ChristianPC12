@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="eagle.svg" alt="Christian Paniagua Castro · Cloud & Platform (Azure) · .NET Developer" width="100%">
+  <img src="above-the-cloud.svg" alt="Christian Paniagua Castro · Cloud & Platform (Azure) · .NET Developer" width="100%">
 </p>
 
 <p align="center">
