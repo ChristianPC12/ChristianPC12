@@ -29,19 +29,7 @@ Winning project of the course.
 
 ## Stack
 
-**Cloud & infra**: Azure, Entra ID, Active Directory, Windows Server, Linux, Docker, VirtualBox, Citrix Hypervisor<br>
-<img src="https://skillicons.dev/icons?i=azure,windows,linux,docker" alt="Cloud and infrastructure">
-
-**Backend**: C#/.NET, Python, Java, PHP, Node.js (Express), REST APIs<br>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,php,nodejs,express" alt="Backend">
-
-**Frontend**: HTML, CSS, JavaScript, TypeScript, jQuery, Bootstrap, React (Vite), Vue<br>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,jquery,bootstrap,react,vite,vue" alt="Frontend">
-
-**Data & tools**: SQL Server, MySQL, PostgreSQL, Git, VS Code<br>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode" alt="Data and tools">
-
-**Networking**: VLAN, OSPF, ACL, NAT, VPN, 802.1X/RADIUS, DNS
+<img src="stack.svg" width="100%" alt="Stack — Cloud & infra: Azure, Entra ID, Active Directory, Windows Server, Linux, Docker, VirtualBox, Citrix Hypervisor. Backend: C#, .NET, Python, Java, PHP, Node.js (Express), REST APIs. Frontend: HTML, CSS, JavaScript, TypeScript, jQuery, Bootstrap, React (Vite), Vue. Data & tools: SQL Server, MySQL, PostgreSQL, Git, GitHub, VS Code. Networking: VLAN, OSPF, ACL, NAT, VPN, 802.1X/RADIUS, DNS.">
 
 ## Certifications
 
