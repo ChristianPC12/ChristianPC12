@@ -29,7 +29,7 @@ Winning project of the course.
 
 ## Stack
 
-<img src="stack.svg" width="100%" alt="Stack — Cloud & infra: Azure, Entra ID, Active Directory, Windows Server, Linux, Docker, VirtualBox, Citrix Hypervisor. Backend: C#, .NET, Python, Java, PHP, Node.js (Express), REST APIs. Frontend: HTML, CSS, JavaScript, TypeScript, jQuery, Bootstrap, React (Vite), Vue. Data & tools: SQL Server, MySQL, PostgreSQL, Git, GitHub, VS Code. Networking: VLAN, OSPF, ACL, NAT, VPN, 802.1X/RADIUS, DNS.">
+<img src="stack-snake.svg" width="100%" alt="Stack — Cloud & infra: Azure, Entra ID, Active Directory, Windows Server, Linux, Docker, VirtualBox, Citrix Hypervisor. Backend: C#, .NET, Python, Java, PHP, Node.js (Express), REST APIs. Frontend: HTML, CSS, JavaScript, TypeScript, jQuery, Bootstrap, React (Vite), Vue. Data & tools: SQL Server, MySQL, PostgreSQL, Git, GitHub, VS Code. Networking: VLAN, OSPF, ACL, NAT, VPN, 802.1X/RADIUS, DNS.">
 
 ## Certifications
 
